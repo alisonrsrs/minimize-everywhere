@@ -28,7 +28,7 @@ This mod was designed to be used with [Windows 11 Taskbar Styler](https://windha
 With the mod enabled in Windhawk:
 
 1. Move the pointer to the monitor you want to configure and press **Ctrl + Alt + F8** to open the area selector. This is the default shortcut; you can change it in the mod's **Settings**.
-2. Drag a rectangle over each empty area you want to use. A thin white frame marks the taskbar bounds, and blue outlines show the selected areas. Keep your selections away from taskbar icons, Start, search, the clock, and other controls.
+2. Drag a rectangle over each empty taskbar area you want to use. Selection is limited to the white taskbar frame, including its upper edge; blue outlines show the selected areas. Use **Enable on wallpaper** for clicks elsewhere on the desktop. Keep your selections away from taskbar icons, Start, search, the clock, and other controls.
 3. Click **Confirm** to save and activate the selected areas, or **Cancel** to discard the current edits. **Reset** clears the draft selection. **Backspace** removes the last rectangle.
 4. Click inside a saved area to show the desktop. Click again to restore the windows.
 5. Press **Ctrl + Alt + F7** to preview the saved areas. Press it again to hide the preview early. This shortcut can also be changed in **Settings**.
@@ -47,23 +47,23 @@ Invisible taskbar buttons are owned by this mod and do not modify the taskbar re
 
 ## Configuration
 
-Change these options in the mod's **Settings** tab and click **Save** to apply them.
+Change these options in the mod's **Settings** tab and click **Save** to apply them. Invisible buttons are built in and activate after you confirm taskbar areas; use Windhawk's standard mod control to enable or disable the mod. The selector is limited to the taskbar frame. **Enable on wallpaper** separately enables clicks on empty desktop wallpaper.
 
 | Setting | Default | Description |
 | --- | --- | --- |
-| Open area selector | Ctrl + Alt + F8 | Opens the visual selection menu. Use Ctrl, Alt, Shift, or Win with F1 through F12. |
+| Open area selector | Ctrl + Alt + F8 | Opens the selector for taskbar areas. Change the shortcut using Ctrl, Alt, Shift, or Win with F1 through F12. |
 | Enable on wallpaper | Off | Minimize your windows by clicking empty wallpaper on the desktop. Click again to restore them. |
-| Monitor scope | All monitors | Uses Windows Show desktop across all monitors. Choose Clicked monitor only to minimize and restore app windows assigned to the clicked monitor. |
-| Allow activation with fullscreen apps | Off | Overrides fullscreen protection. **Warning: enabling this may cause problems in some games, including FPS games.** |
-| Activation mouse button | Left click | Choose Left click or Right click. |
-| Activation modifier | None | Choose None, Ctrl, Alt, Shift, or Ctrl + Alt. Hold the selected modifier while clicking. |
-| Preview click areas shortcut | Ctrl + Alt + F7 | Shows rounded previews of the saved areas. Press again to hide. |
-| Preview duration (seconds) | 5 | Time before the preview disappears automatically (1–30 seconds). Ignored while Always show preview is enabled. |
-| Always show preview | Off | Keeps the saved areas visible. The preview hides while editing or while fullscreen protection is active, and follows display layout changes. |
-| Preview color (HEX) | #FFFFFF | Color of the preview frame and fill, using #RRGGBB. The default is white. |
-| Frame opacity (%) | 100 | Opacity of the preview outline (0–100). 0 is fully transparent and 100 is fully opaque. |
-| Fill opacity (%) | 10 | Opacity inside each preview box (0–100), independent of the outline. |
-| Preview corner radius | 12 | Corner radius of preview boxes in screen pixels. Use 0 for square corners. |
+| Monitor scope | All monitors | Show or restore windows across all monitors, or choose Clicked monitor only. The clicked-monitor mode restores windows minimized by the previous click and excludes windows that were already minimized. |
+| Allow activation with fullscreen apps | Off | By default, activation and previews are blocked while a fullscreen app is visible. Enabling this also permits invisible taskbar buttons over fullscreen content. **Warning: this may cause problems in games, including FPS games.** |
+| Activation mouse button | Left click | Choose Left click or Right click to trigger Show desktop in selected areas and, when enabled, on desktop wallpaper. |
+| Activation modifier | None | Choose None, Ctrl, Alt, Shift, or Ctrl + Alt. Hold the selected modifier combination while clicking. |
+| Preview click areas shortcut | Ctrl + Alt + F7 | Shows the saved areas without opening the editor. Press again to hide. Change the shortcut using Ctrl, Alt, Shift, or Win with F1 through F12. |
+| Preview duration (seconds) | 5 | Automatically hides a temporary preview after 1–30 seconds. Ignored when Always show preview is on. |
+| Always show preview | Off | Keeps saved areas visible. Previews hide while editing or while fullscreen protection is active, and follow display layout changes. |
+| Preview color (HEX) | #FFFFFF | Frame and fill color in #RRGGBB format. The default is white. |
+| Frame opacity (%) | 100 | Preview frame opacity from 0 (transparent) to 100 (opaque). |
+| Fill opacity (%) | 10 | Preview fill opacity from 0 (transparent) to 100 (opaque), independent of the frame. |
+| Preview corner radius | 12 | Corner radius from 0 to 200 screen pixels. Use 0 for square corners. |
 
 ## License
 
