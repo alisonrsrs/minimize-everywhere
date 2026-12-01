@@ -6,6 +6,8 @@ This mod was designed for [Windows 11 Taskbar Styler](https://windhawk.net/mods/
 
 ![Minimize everywhere demonstration](https://raw.githubusercontent.com/alisonrsrs/minimize-everywhere/main/assets/demo.gif)
 
+[Watch the silent MP4 demonstration](https://github.com/alisonrsrs/minimize-everywhere/raw/refs/heads/main/assets/demo.mp4)
+
 
 
 ## Installation
