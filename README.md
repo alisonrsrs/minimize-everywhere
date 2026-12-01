@@ -6,10 +6,6 @@ This mod was designed for [Windows 11 Taskbar Styler](https://windhawk.net/mods/
 
 ![Minimize everywhere demonstration](https://raw.githubusercontent.com/alisonrsrs/minimize-everywhere/main/assets/demo.gif)
 
-
-
-
-
 ### Install from Windhawk
 
 1. Download and install [Windhawk](https://windhawk.net/).
@@ -36,9 +32,17 @@ This mod was designed for [Windows 11 Taskbar Styler](https://windhawk.net/mods/
 5. Click empty wallpaper inside a saved area to show the desktop. Click again to restore the windows.
 6. Press **Ctrl + Alt + F7** to preview the saved areas. Press it again to hide the preview early.
 
-Confirming an empty selection enables activation on any empty wallpaper. Desktop icons and taskbar controls retain their own actions. Dragging a selection rectangle does not trigger Show desktop.
+A fresh installation is inactive until at least one area is selected and confirmed. Resetting and confirming an empty selection disables the click action. Enable **Use the whole wallpaper** explicitly to activate all empty wallpaper. Desktop icons and taskbar controls retain their own actions. Dragging a selection rectangle does not trigger Show desktop.
 
 In **Clicked monitor only** mode, the mod restores the windows minimized by its previous click on that monitor. Windows that were already minimized are excluded.
+
+## Related mods
+
+[Click on empty taskbar space](https://windhawk.net/mods/taskbar-empty-space-clicks) configures actions on the taskbar window. Minimize everywhere receives clicks on the desktop wallpaper, including wallpaper exposed by Click-through taskbar. Its visual editor supports multiple arbitrary, resolution-aware regions across monitors and a configurable preview. These desktop regions and their editor are the reason for this separate mod.
+
+[Win+D per monitor](https://windhawk.net/mods/win-d-per-monitor) provides a keyboard-based, per-monitor desktop action. The clicked-monitor setting here applies that scope to the user-defined wallpaper click areas.
+
+Taskbar hit testing remains the responsibility of the taskbar and its styling mods. If a transparent area still belongs to the taskbar window, desktop clicks cannot reach this mod.
 
 ## Configuration
 
@@ -47,6 +51,7 @@ Change these options in the mod's **Settings** tab and click **Save** to apply t
 | Setting | Default | Description |
 | --- | --- | --- |
 | Open area selector | Ctrl + Alt + F8 | Opens the visual selection menu. Use Ctrl, Alt, Shift, or Win with F1 through F12. |
+| Use the whole wallpaper | Off | Explicitly enables all empty wallpaper. Otherwise, only selected areas are active. |
 | Monitor scope | All monitors | Uses Windows Show desktop across all monitors. Choose Clicked monitor only to minimize and restore app windows assigned to the clicked monitor. |
 | Allow activation with fullscreen apps | Off | Overrides fullscreen protection. **Warning: enabling this may cause problems in some games, including FPS games.** |
 | Activation mouse button | Left click | Choose Left click or Right click. |
@@ -61,4 +66,4 @@ Change these options in the mod's **Settings** tab and click **Save** to apply t
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](https://github.com/alisonrsrs/minimize-everywhere/blob/main/LICENSE).
