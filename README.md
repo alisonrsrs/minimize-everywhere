@@ -6,20 +6,16 @@ This mod was designed for [Windows 11 Taskbar Styler](https://windhawk.net/mods/
 
 ![Minimize everywhere demonstration](https://raw.githubusercontent.com/alisonrsrs/minimize-everywhere/main/assets/demo.gif)
 
-[Watch the silent MP4 demonstration](https://github.com/alisonrsrs/minimize-everywhere/raw/refs/heads/main/assets/demo.mp4)
 
 
 
-## Installation
 
-Requires Windows 11, Windhawk, and a 64-bit Explorer process.
+### Install from Windhawk
 
-1. Download [minimize-everywhere.wh.cpp](https://raw.githubusercontent.com/alisonrsrs/minimize-everywhere/main/minimize-everywhere.wh.cpp).
-2. Open Windhawk and choose **Create a new mod**.
-3. Replace the template with the downloaded source, then save and compile.
-4. Configure the mod in its **Settings** tab.
-
-This repository contains the standalone mod source. Installation through the official Windhawk catalog requires a separate submission.
+1. Download and install [Windhawk](https://windhawk.net/).
+2. Open Windhawk and select **Explore**.
+3. Search for **Minimize everywhere**.
+4. Open the mod and click **Install**.
 
 ## Key Features
 
