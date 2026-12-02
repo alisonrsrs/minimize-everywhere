@@ -14,6 +14,8 @@ The mod creates invisible buttons over your confirmed taskbar areas automaticall
 
 With the mod enabled in Windhawk:
 
+On first use, the area selector opens automatically once. Cancel or Esc closes it without activating new areas. It will not reopen automatically after cancellation, settings changes, or restarting Explorer. Use the selection shortcut below to open it again. Existing confirmed selections remain active when you cancel edits.
+
 1. Move the pointer to the monitor you want to configure and press **Ctrl + Alt + F8** to open the area selector. This is the default shortcut; you can change it in the mod's **Settings**.
 2. Drag a rectangle over each empty taskbar area you want to use. Selection is limited to the white taskbar frame, including its upper edge; blue outlines show the selected areas. Use **Enable on wallpaper** for clicks elsewhere on the desktop. Keep your selections away from taskbar icons, Start, search, the clock, and other controls.
 3. Click **Confirm** to save and activate the selected areas, or **Cancel** to discard the current edits. **Reset** clears the draft selection. **Backspace** removes the last rectangle.
